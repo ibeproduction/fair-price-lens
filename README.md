@@ -162,7 +162,7 @@ Python, pandas, NumPy, scikit-learn, XGBoost, Matplotlib, Plotly, Streamlit, Jup
 
 - Medium article: [read it here](docs/articles/medium-article.md) (Medium link coming soon)
 - DEV.to article: [read it here](docs/articles/devto-article.md) (DEV.to link coming soon)
-- YouTube demo: coming soon
+- YouTube demo (in Urdu): [watch the video](https://youtu.be/ZwZLCg5Vl3k)
 
 ## Author and license
 
