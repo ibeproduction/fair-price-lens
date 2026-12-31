@@ -124,7 +124,7 @@ fair-price-lens/
 ├── data/                      Raw data, cleaned data and a 2,000-row sample
 ├── models/                    Trained model
 ├── results/                   Scores and charts
-├── docs/                      Dataset and algorithm notes, screenshots
+├── docs/                      Dataset and algorithm notes, articles, screenshots
 └── tests/                     Automatic tests
 ```
 
@@ -159,8 +159,8 @@ Python, pandas, NumPy, scikit-learn, XGBoost, Matplotlib, Plotly, Streamlit, Jup
 
 ## Links
 
-- Medium article: coming soon
-- DEV.to article: coming soon
+- Medium article: [read it here](docs/articles/medium-article.md) (Medium link coming soon)
+- DEV.to article: [read it here](docs/articles/devto-article.md) (DEV.to link coming soon)
 - YouTube demo: coming soon
 
 ## Author and license
