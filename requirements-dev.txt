@@ -1,0 +1,6 @@
+# Extra tools for the tests and the notebook
+-r requirements.txt
+pytest==9.2.0
+ruff==0.17.8
+nbconvert
+ipykernel

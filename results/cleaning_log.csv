@@ -1,0 +1,6 @@
+step,rows
+raw listings,77878
+"drop rows missing price, year, engine or fuel",71955
+drop duplicate ads,71617
+"remove outliers (price, mileage, engine, year)",69888
+keep car models with at least 30 ads,68011

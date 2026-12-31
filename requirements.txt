@@ -1,0 +1,9 @@
+# Tested with Python 3.11. scikit-learn and xgboost must match the versions that saved the model.
+pandas==3.1.2
+numpy==2.4.6
+scikit-learn==1.9.1
+xgboost==3.2.0
+matplotlib==3.11.2
+joblib==1.6.0
+plotly==7.3.0
+streamlit==1.69.0

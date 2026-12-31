@@ -1,0 +1,21 @@
+{
+  "best_params": {
+    "model__subsample": 0.8,
+    "model__n_estimators": 800,
+    "model__min_child_weight": 1,
+    "model__max_depth": 8,
+    "model__learning_rate": 0.05,
+    "model__colsample_bytree": 0.8
+  },
+  "test_metrics": {
+    "MAE_PKR": 301246.2418767919,
+    "RMSE_PKR": 974369.9385197357,
+    "R2": 0.9597965611801105,
+    "R2_log": 0.9726917279355981,
+    "MAPE_%": 8.948045769100137
+  },
+  "band_coverage_80": 0.7428508417260898,
+  "band_median_width_pkr": 550789.375,
+  "n_train": 54408,
+  "n_test": 13603
+}
