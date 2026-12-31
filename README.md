@@ -125,7 +125,8 @@ fair-price-lens/
 ├── models/                    Trained model
 ├── results/                   Scores and charts
 ├── docs/                      Dataset and algorithm notes, articles, screenshots
-└── tests/                     Automatic tests
+├── tests/                     Automatic tests
+└── viva/                      Viva guide (Word file)
 ```
 
 ## Dataset

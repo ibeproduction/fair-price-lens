@@ -16,6 +16,3 @@ Thumbs.db
 # Secrets
 .env
 .streamlit/secrets.toml
-
-# Personal study notes
-viva/
